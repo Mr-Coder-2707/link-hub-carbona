@@ -9,7 +9,7 @@ const LINKS = Object.freeze({
     { name: "LinkedIn", url: "https://www.linkedin.com/company/carbona-%D9%83%D8%B1%D8%A8%D9%88%D9%86%D8%A9/", icon: '<path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 10v9"/>' },
     { name: "X", url: "", icon: '<path d="m5 4 14 16M19 4 5 20"/>' },
     { name: "YouTube", url: "", icon: '<rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/>' },
-    { name: "WhatsApp", url: "", icon: '<path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.2A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2 2 3.5 4 4l1-1 2 1c-.2 1.3-1.2 2.2-2.5 2.1A8 8 0 0 1 8.4 9c-.1-1.3.8-2.3 2.1-2.5l1 2-1 1Z"/>' },
+    { name: "WhatsApp", url: "https://wa.me/message/KYR6TC7RXBDSD1", icon: '<path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.2A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2 2 3.5 4 4l1-1 2 1c-.2 1.3-1.2 2.2-2.5 2.1A8 8 0 0 1 8.4 9c-.1-1.3.8-2.3 2.1-2.5l1 2-1 1Z"/>' },
     { name: "TikTok", url: "", icon: '<path d="M14 4v10.5a4 4 0 1 1-4-4M14 4c.5 3 2.5 5 5 5"/>' }
   ]
 });
