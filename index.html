@@ -944,6 +944,30 @@
       text-transform: uppercase;
     }
 
+    .footer-credit {
+      flex-basis: 100%;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.7rem;
+      color: var(--charcoal-subtle);
+      letter-spacing: 0.025em;
+    }
+
+    .footer-credit a {
+      color: var(--gold);
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 160ms ease;
+    }
+
+    .footer-credit a:hover,
+    .footer-credit a:focus-visible {
+      color: var(--forest);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     /* Toast Notification */
     .toast {
       position: fixed;
@@ -1468,6 +1492,10 @@
         <span class="footer-ar" lang="ar" dir="rtl">كربونة</span>
       </div>
       <span class="footer-note">Environmental Intelligence · Egypt</span>
+      <div class="footer-credit">
+        Designed &amp; Developed by
+        <a href="https://github.com/Mr-Coder-2707" target="_blank" rel="noopener noreferrer">Mr.Coder</a>
+      </div>
     </footer>
   </div>
 
