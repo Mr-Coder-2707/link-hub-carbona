@@ -29,7 +29,7 @@
   />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="https://link.carbona.me/assets/carbona-mascot.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/carbona-mascot.svg" />
 
   <!-- Typography: Arabic + Editorial Sans + Precision Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1127,20 +1127,13 @@
             <img
               id="carbonaLogo"
               class="hero-logo"
-              src="https://link.carbona.me/assets/carbona-mascot.svg"
+              src="assets/carbona-mascot.svg"
               alt="CARBONA Official Logo"
               width="208"
               height="140"
               decoding="async"
               fetchpriority="high"
             />
-            <div id="logoFallback" class="logo-fallback" aria-hidden="true">
-              <svg viewBox="0 0 64 64" width="60" height="60" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#123C32" stroke-width="2.5" fill="#FAF8F3"/>
-                <polygon points="32,14 47,23 47,41 32,50 17,41 17,23" stroke="#B99A62" stroke-width="1.5" fill="none"/>
-                <circle cx="32" cy="32" r="7" fill="#123C32"/>
-              </svg>
-            </div>
           </div>
 
           <h1 class="brand-wordmark">CARBONA</h1>
@@ -1478,13 +1471,13 @@
 
   <script>
     (function () {
-      // Graceful fallback if the external SVG logo cannot load
+      // Keep the original CARBONA asset on the current deployment origin.
+      // Never substitute the official logo with a synthetic geometric mark.
       var logoImg = document.getElementById("carbonaLogo");
-      var logoFallback = document.getElementById("logoFallback");
-      if (logoImg && logoFallback) {
+      if (logoImg) {
         logoImg.addEventListener("error", function () {
-          logoImg.style.display = "none";
-          logoFallback.style.display = "inline-flex";
+          var frame = logoImg.closest(".logo-frame");
+          if (frame) frame.hidden = true;
         });
       }
 
