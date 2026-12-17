@@ -1,68 +1,1557 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0f3d2e">
-  <meta name="description" content="Official CARBONA links. Explore carbon footprint management and environmental intelligence for Egyptian industry.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://carbona-tau.vercel.app/">
-  <meta property="og:site_name" content="CARBONA">
-  <meta property="og:title" content="CARBONA — Official Links">
-  <meta property="og:description" content="Carbon footprint management and environmental intelligence for Egyptian industry.">
-  <meta property="og:image" content="https://carbona-tau.vercel.app/assets/og-image.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CARBONA — Official Links">
-  <meta name="twitter:description" content="Carbon footprint management and environmental intelligence for Egyptian industry.">
-  <meta name="twitter:image" content="https://carbona-tau.vercel.app/assets/og-image.jpg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CARBONA — Official Links</title>
-  <link rel="icon" type="image/svg+xml" href="assets/carbona-mascot.svg">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
+  <meta
+    name="description"
+    content="Official CARBONA links. Explore carbon footprint management and environmental intelligence for Egyptian industry."
+  />
+  <meta name="theme-color" content="#0B2923" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CARBONA — Official Links" />
+  <meta
+    property="og:description"
+    content="Carbon footprint management and environmental intelligence for Egyptian industry."
+  />
+  <meta property="og:image" content="https://link.carbona.me/assets/og-image.jpg" />
+  <link rel="canonical" href="https://link.carbona.me/" />
+  <meta property="og:url" content="https://link.carbona.me/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://link.carbona.me/assets/og-image.jpg" />
+  <meta name="twitter:title" content="CARBONA — Official Links" />
+  <meta
+    name="twitter:description"
+    content="Carbon footprint management and environmental intelligence for Egyptian industry."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="https://link.carbona.me/assets/carbona-mascot.svg" />
+
+  <!-- Typography: Arabic + Editorial Sans + Precision Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --forest: #123C32;
+      --forest-dark: #0B2923;
+      --off-white: #F5F3EC;
+      --sand: #E8E3D7;
+      --sand-soft: #EFECE3;
+      --gold: #B99A62;
+      --gold-soft: rgba(185, 154, 98, 0.28);
+      --gold-tint: rgba(185, 154, 98, 0.11);
+      --charcoal: #202723;
+      --charcoal-muted: #4E5A54;
+      --charcoal-subtle: #6D7872;
+      --border: rgba(18, 60, 50, 0.13);
+      --border-strong: rgba(18, 60, 50, 0.24);
+      --surface: #FAF8F3;
+      --shadow-sm: 0 2px 10px rgba(11, 41, 35, 0.04);
+      --shadow-md: 0 12px 32px rgba(11, 41, 35, 0.08);
+      --shadow-lg: 0 22px 54px rgba(11, 41, 35, 0.18);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-arabic: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--off-white);
+      color: var(--charcoal);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(18, 60, 50, 0.065), transparent 65%),
+        radial-gradient(circle at 90% 18%, rgba(185, 154, 98, 0.09), transparent 36%),
+        radial-gradient(circle at 8% 82%, rgba(18, 60, 50, 0.045), transparent 40%);
+    }
+
+    /* Subtle Egyptian architectural lattice grid overlay */
+    .bg-lattice {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.42;
+      background-image:
+        linear-gradient(to right, rgba(18, 60, 50, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(18, 60, 50, 0.04) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 72% 58% at 50% 24%, #000 0%, transparent 78%);
+      -webkit-mask-image: radial-gradient(ellipse 72% 58% at 50% 24%, #000 0%, transparent 78%);
+    }
+
+    /* Skip link for keyboard accessibility */
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 16px;
+      z-index: 100;
+      background: var(--forest-dark);
+      color: var(--off-white);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      transition: top 0.2s var(--ease);
+    }
+    .skip-link:focus {
+      top: 16px;
+      outline: none;
+    }
+
+    .page-shell {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 14px 16px 36px;
+    }
+
+    /* Top utility bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 4px 0 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+      animation: fadeUp 0.55s var(--ease) both;
+    }
+
+    .topbar-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--forest);
+      font-weight: 500;
+    }
+
+    .topbar-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 4px rgba(185, 154, 98, 0.22);
+      flex-shrink: 0;
+    }
+
+    .topbar-meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--charcoal-subtle);
+      white-space: nowrap;
+    }
+
+    /* Hero section */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, #FAF8F3 0%, #EFEBE0 100%);
+      border: 1px solid var(--border);
+      padding: 22px 20px 20px;
+      box-shadow: var(--shadow-sm);
+      animation: fadeUp 0.6s var(--ease) 0.04s both;
+    }
+
+    /* Gold corner architectural ticks (subtle Egyptian geometric nod) */
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      border-color: var(--gold);
+      opacity: 0.7;
+    }
+    .hero::before {
+      top: 14px;
+      left: 14px;
+      border-top: 1.5px solid var(--gold);
+      border-left: 1.5px solid var(--gold);
+    }
+    .hero::after {
+      bottom: 14px;
+      right: 14px;
+      border-bottom: 1.5px solid var(--gold);
+      border-right: 1.5px solid var(--gold);
+    }
+
+    /* Abstract carbon-lattice SVG visual */
+    .hero-network {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.34;
+    }
+
+    .hero-node-pulse {
+      animation: nodePulse 5.5s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .hero-node-pulse.delay-1 { animation-delay: 1.6s; }
+    .hero-node-pulse.delay-2 { animation-delay: 3.1s; }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+    }
+
+    .arabic-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(18, 60, 50, 0.055);
+      border: 1px solid rgba(185, 154, 98, 0.32);
+      color: var(--forest-dark);
+      font-family: var(--font-arabic);
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.3;
+      direction: rtl;
+      unicode-bidi: isolate;
+      letter-spacing: 0;
+    }
+
+    .arabic-badge-line {
+      width: 18px;
+      height: 1px;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .logo-frame {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(18, 60, 50, 0.09);
+      box-shadow: 0 4px 14px rgba(11, 41, 35, 0.04);
+      max-width: 100%;
+    }
+
+    .hero-logo {
+      display: block;
+      height: clamp(48px, 10vw, 66px);
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .logo-fallback {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+    }
+
+    .brand-wordmark {
+      margin: 2px 0 0;
+      font-family: var(--font-sans);
+      font-size: clamp(1.1rem, 3vw, 1.32rem);
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--forest-dark);
+      padding-left: 0.24em;
+      line-height: 1.2;
+    }
+
+    .hero-desc {
+      margin: 0;
+      max-width: 440px;
+      font-size: clamp(0.88rem, 2.3vw, 0.96rem);
+      line-height: 1.5;
+      color: var(--charcoal-muted);
+    }
+
+    /* Section header pattern */
+    .section {
+      margin-top: 18px;
+      animation: fadeUp 0.6s var(--ease) both;
+    }
+    .section.s-cta { animation-delay: 0.12s; }
+    .section.s-social { animation-delay: 0.18s; }
+    .section.s-contact { animation-delay: 0.24s; }
+    .section.s-thanks { animation-delay: 0.3s; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 9px;
+      padding: 0 2px;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--forest);
+    }
+
+    .section-label::before {
+      content: "";
+      width: 14px;
+      height: 1.5px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    .section-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Primary Website CTA Card */
+    .primary-cta {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest) 100%);
+      color: var(--off-white);
+      text-decoration: none;
+      border: 1px solid rgba(185, 154, 98, 0.42);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease);
+    }
+
+    .primary-cta::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 92% 18%, rgba(185, 154, 98, 0.24), transparent 44%),
+        linear-gradient(120deg, transparent 0%, rgba(245, 243, 236, 0.05) 50%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .primary-cta:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: 0 26px 60px rgba(11, 41, 35, 0.26);
+    }
+
+    .primary-cta:focus-visible {
+      outline: 2.5px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .cta-top {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cta-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .cta-url-pill {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: rgba(245, 243, 236, 0.85);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(245, 243, 236, 0.09);
+      border: 1px solid rgba(245, 243, 236, 0.16);
+    }
+
+    .cta-body {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .cta-title {
+      margin: 0;
+      font-size: clamp(1.12rem, 3vw, 1.28rem);
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: #FFFFFF;
+    }
+
+    .cta-desc {
+      margin: 0;
+      font-size: 0.85rem;
+      color: rgba(245, 243, 236, 0.84);
+      max-width: 400px;
+    }
+
+    .cta-action {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      align-self: flex-start;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--gold);
+      color: var(--forest-dark);
+      font-size: 0.83rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      transition: background-color 0.22s var(--ease), transform 0.22s var(--ease);
+    }
+
+    .primary-cta:hover .cta-action {
+      background: #C9AB74;
+    }
+
+    .cta-action svg {
+      width: 17px;
+      height: 17px;
+      transition: transform 0.28s var(--ease);
+    }
+
+    .primary-cta:hover .cta-action svg {
+      transform: translate(3px, -2px);
+    }
+
+    /* Active Social Cards Grid */
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .social-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      min-height: 64px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--charcoal);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease), background-color 0.28s var(--ease);
+    }
+
+    .social-card:hover {
+      transform: translateY(-2px);
+      background: #FFFFFF;
+      border-color: rgba(185, 154, 98, 0.72);
+      box-shadow: var(--shadow-md);
+    }
+
+    .social-card:focus-visible {
+      outline: 2.5px solid var(--forest);
+      outline-offset: 2px;
+      border-color: var(--gold);
+    }
+
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sand-soft);
+      border: 1px solid rgba(18, 60, 50, 0.08);
+      color: var(--forest);
+      flex-shrink: 0;
+      transition: background-color 0.28s var(--ease), color 0.28s var(--ease), border-color 0.28s var(--ease);
+    }
+
+    .social-card:hover .social-icon {
+      background: var(--forest);
+      color: var(--off-white);
+      border-color: var(--forest);
+    }
+
+    .social-icon svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .social-info {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .social-name {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--forest-dark);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .social-sub {
+      font-size: 0.8rem;
+      color: var(--charcoal-subtle);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .social-arrow {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--charcoal-subtle);
+      border: 1px solid transparent;
+      flex-shrink: 0;
+      transition: transform 0.28s var(--ease), color 0.28s var(--ease), background-color 0.28s var(--ease), border-color 0.28s var(--ease);
+    }
+
+    .social-card:hover .social-arrow {
+      color: var(--forest-dark);
+      background: var(--gold-tint);
+      border-color: var(--gold-soft);
+      transform: translate(2px, -2px);
+    }
+
+    .social-arrow svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Coming Soon Platforms */
+    .upcoming-label {
+      margin: 18px 0 10px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--charcoal-subtle);
+    }
+
+    .upcoming-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .upcoming-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 15px 10px;
+      border-radius: var(--radius-md);
+      background: rgba(232, 227, 215, 0.45);
+      border: 1px dashed rgba(18, 60, 50, 0.2);
+      color: var(--charcoal-subtle);
+      text-align: center;
+      cursor: default;
+      user-select: none;
+    }
+
+    .upcoming-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(245, 243, 236, 0.8);
+      border: 1px solid rgba(18, 60, 50, 0.08);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--charcoal-subtle);
+      opacity: 0.78;
+    }
+
+    .upcoming-icon svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .upcoming-name {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--charcoal-muted);
+      line-height: 1.2;
+    }
+
+    .upcoming-pill {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      color: var(--forest);
+      background: rgba(185, 154, 98, 0.14);
+      border: 1px solid rgba(185, 154, 98, 0.3);
+      white-space: nowrap;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+      flex: 1;
+      text-decoration: none;
+      color: var(--charcoal);
+      border-radius: 10px;
+      padding: 2px;
+      transition: color 0.2s var(--ease);
+    }
+
+    .contact-link:hover .contact-value {
+      color: var(--forest);
+    }
+
+    .contact-link:focus-visible {
+      outline: 2px solid var(--forest);
+      outline-offset: 4px;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--sand-soft);
+      border: 1px solid rgba(18, 60, 50, 0.08);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--forest);
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .contact-meta {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .contact-kind {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--charcoal-subtle);
+    }
+
+    .contact-value {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--forest-dark);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: color 0.2s var(--ease);
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--off-white);
+      color: var(--forest);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .copy-btn:hover {
+      background: var(--forest);
+      color: var(--off-white);
+      border-color: var(--forest);
+    }
+
+    .copy-btn:focus-visible {
+      outline: 2px solid var(--forest);
+      outline-offset: 2px;
+    }
+
+    .copy-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* WITH THANKS Section */
+    .thanks-card {
+      border-radius: var(--radius-lg);
+      background: var(--sand-soft);
+      border: 1px solid var(--border);
+      padding: 22px 20px;
+    }
+
+    .thanks-heading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 0 16px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--forest);
+    }
+
+    .thanks-heading::before,
+    .thanks-heading::after {
+      content: "";
+      height: 1px;
+      width: 28px;
+      background: var(--gold);
+      opacity: 0.75;
+    }
+
+    .thanks-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .thanks-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 16px;
+      min-height: 54px;
+      border-radius: 13px;
+      background: var(--surface);
+      border: 1px solid rgba(18, 60, 50, 0.11);
+      text-decoration: none;
+      color: var(--forest-dark);
+      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .thanks-link:hover {
+      transform: translateY(-2px);
+      background: #FFFFFF;
+      border-color: rgba(185, 154, 98, 0.7);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .thanks-link:focus-visible {
+      outline: 2px solid var(--forest);
+      outline-offset: 2px;
+    }
+
+    .thanks-person {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .thanks-monogram {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--forest);
+      color: var(--gold);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .thanks-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--forest);
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(18, 60, 50, 0.06);
+      border: 1px solid rgba(18, 60, 50, 0.1);
+      flex-shrink: 0;
+    }
+
+    .thanks-wa svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.78rem;
+      color: var(--charcoal-subtle);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-ar {
+      font-family: var(--font-arabic);
+      font-weight: 600;
+      color: var(--forest);
+      direction: rtl;
+      unicode-bidi: isolate;
+    }
+
+    .footer-note {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 16px);
+      z-index: 90;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--forest-dark);
+      color: var(--off-white);
+      border: 1px solid var(--gold);
+      box-shadow: var(--shadow-lg);
+      font-size: 0.84rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.24s var(--ease), transform 0.24s var(--ease);
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .toast svg {
+      width: 15px;
+      height: 15px;
+      color: var(--gold);
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes nodePulse {
+      0%, 100% {
+        opacity: 0.35;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.95;
+        transform: scale(1.25);
+      }
+    }
+
+    /* Tablet & Desktop Refinements */
+    @media (min-width: 600px) {
+      .page-shell {
+        padding: 22px 24px 48px;
+      }
+
+      .hero {
+        padding: 26px 28px 24px;
+      }
+
+      .primary-cta {
+        padding: 20px 24px;
+      }
+
+      .cta-bottom-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      .cta-action {
+        align-self: flex-end;
+        white-space: nowrap;
+      }
+
+      .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .thanks-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .upcoming-grid {
+        grid-template-columns: 1fr;
+      }
+      .upcoming-card {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 14px;
+      }
+      .upcoming-name {
+        flex: 1;
+        text-align: left;
+        padding-left: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
 <body>
-  <main class="phone">
-    <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
-    <header class="brand">
-      <div class="mark-wrap"><img class="mark" src="assets/carbona-mascot.svg" alt="CARBONA mascot"></div>
-      <p class="arabic" lang="ar" dir="rtl">كربونة</p>
-      <h1>CARBONA</h1>
-      <p class="descriptor">Measure emissions. Manage impact. Reduce your footprint.</p>
-      <p class="intro">Carbon footprint management and environmental intelligence for Egyptian industry.</p>
-    </header>
-    <section class="links" aria-labelledby="connect-heading">
-      <div class="section-label"><span id="connect-heading">CONNECT WITH CARBONA</span><span class="rule"></span></div>
-      <a class="link-card primary" data-link="website" target="_blank" rel="noopener noreferrer">
-        <span class="icon globe" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
-        <span class="link-copy"><strong>Explore CARBONA</strong><small>Our platform, mission &amp; approach</small></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link-card" data-link="email">
-        <span class="icon mail" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
-        <span class="link-copy"><strong>Email our team</strong><small>Carbona.info@gmail.com</small></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link-card" data-link="phone">
-        <span class="icon phone-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h3l2 5-2.5 1.5a14 14 0 0 0 5 5L16 12l5 2v3c0 1.1-.9 2-2 2C10.7 19 5 13.3 5 5c0-1.1.9-2 2-2Z"/></svg></span>
-        <span class="link-copy"><strong>Call CARBONA</strong><small dir="ltr">+20 11 55328297</small></span><span class="arrow" aria-hidden="true">↗</span>
-      </a>
-    </section>
-    <section class="social" aria-labelledby="social-heading">
-      <div class="section-label"><span id="social-heading">FOLLOW CARBONA</span><span class="rule"></span></div>
-      <div id="social-links" class="social-grid"></div>
-    </section>
-    <section class="thanks" aria-labelledby="thanks-heading">
-      <div class="section-label"><span id="thanks-heading">WITH THANKS</span><span class="rule"></span></div>
-      <p class="thanks-intro">Our social media managers</p>
-      <div class="thanks-grid">
-        <a class="thanks-card" href="https://wa.me/201066793517" target="_blank" rel="noopener noreferrer" aria-label="Contact Rehab Ebrahim on WhatsApp">
-          <span class="thanks-copy"><strong>Rehab Ebrahim</strong><small dir="ltr">+20 10 6679 3517</small></span><span class="arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="thanks-card" href="https://wa.me/201155328161" target="_blank" rel="noopener noreferrer" aria-label="Contact Eslam Hany on WhatsApp">
-          <span class="thanks-copy"><strong>Eslam Hany</strong><small dir="ltr">+20 11 5532 8161</small></span><span class="arrow" aria-hidden="true">↗</span>
-        </a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="bg-lattice" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Top Architectural Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-mark">
+        <span class="topbar-dot" aria-hidden="true"></span>
+        <span>Official Links</span>
       </div>
-    </section>
-    <footer><p class="footer-note"><span class="leaf" aria-hidden="true">✳</span> Measure clearly. Move meaningfully.</p><p>© <span id="year">2026</span> CARBONA · كربونة</p></footer>
-  </main>
+      <div class="topbar-meta">ClimateTech · Egypt</div>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section class="hero" aria-label="CARBONA Brand Identity">
+        <!-- Abstract Carbon Molecular Lattice & Industrial Data Network SVG -->
+        <svg
+          class="hero-network"
+          viewBox="0 0 760 460"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <defs>
+            <linearGradient id="netStroke" x1="0" y1="0" x2="760" y2="460" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#123C32" stop-opacity="0.14" />
+              <stop offset="50%" stop-color="#B99A62" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#123C32" stop-opacity="0.08" />
+            </linearGradient>
+          </defs>
+
+          <!-- Stepped geometric rings (subtle architectural reference) -->
+          <path d="M90 380 L165 305 L240 305 L295 250" stroke="url(#netStroke)" stroke-width="1" />
+          <path d="M670 80 L595 155 L520 155 L465 210" stroke="url(#netStroke)" stroke-width="1" />
+
+          <!-- Left hexagonal carbon bond cluster -->
+          <g stroke="#123C32" stroke-opacity="0.11" stroke-width="1">
+            <polygon points="84,110 124,86 164,110 164,156 124,180 84,156" />
+            <polygon points="164,156 204,132 244,156 244,202 204,226 164,202" />
+            <line x1="124" y1="180" x2="124" y2="232" />
+            <line x1="84" y1="110" x2="40" y2="84" />
+          </g>
+
+          <!-- Right hexagonal carbon bond cluster -->
+          <g stroke="#123C32" stroke-opacity="0.11" stroke-width="1">
+            <polygon points="596,290 636,266 676,290 676,336 636,360 596,336" />
+            <polygon points="516,336 556,312 596,336 596,382 556,406 516,382" />
+            <line x1="636" y1="266" x2="636" y2="220" />
+            <line x1="676" y1="336" x2="724" y2="364" />
+          </g>
+
+          <!-- Subtle diagonal data axis -->
+          <line x1="0" y1="420" x2="210" y2="280" stroke="#B99A62" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 5" />
+          <line x1="760" y1="40" x2="550" y2="180" stroke="#B99A62" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 5" />
+
+          <!-- Precision nodes -->
+          <circle class="hero-node-pulse" cx="124" cy="86" r="3.5" fill="#B99A62" />
+          <circle cx="164" cy="156" r="3" fill="#123C32" fill-opacity="0.28" />
+          <circle cx="244" cy="202" r="2.5" fill="#123C32" fill-opacity="0.22" />
+          <circle class="hero-node-pulse delay-1" cx="596" cy="290" r="3.5" fill="#B99A62" />
+          <circle cx="556" cy="312" r="2.5" fill="#123C32" fill-opacity="0.24" />
+          <circle class="hero-node-pulse delay-2" cx="636" cy="220" r="3" fill="#123C32" fill-opacity="0.32" />
+        </svg>
+
+        <div class="hero-inner">
+          <div class="arabic-badge" lang="ar" dir="rtl">
+            <span class="arabic-badge-line" aria-hidden="true"></span>
+            <span>كربونة</span>
+            <span class="arabic-badge-line" aria-hidden="true"></span>
+          </div>
+
+          <div class="logo-frame">
+            <img
+              id="carbonaLogo"
+              class="hero-logo"
+              src="https://link.carbona.me/assets/carbona-mascot.svg"
+              alt="CARBONA Official Logo"
+              width="208"
+              height="140"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <div id="logoFallback" class="logo-fallback" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="60" height="60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#123C32" stroke-width="2.5" fill="#FAF8F3"/>
+                <polygon points="32,14 47,23 47,41 32,50 17,41 17,23" stroke="#B99A62" stroke-width="1.5" fill="none"/>
+                <circle cx="32" cy="32" r="7" fill="#123C32"/>
+              </svg>
+            </div>
+          </div>
+
+          <h1 class="brand-wordmark">CARBONA</h1>
+
+          <p class="hero-desc">
+            Carbon footprint management and environmental intelligence for Egyptian industry.
+          </p>
+        </div>
+      </section>
+
+      <!-- PRIMARY WEBSITE CTA -->
+      <section class="section s-cta" aria-labelledby="platform-heading">
+        <div class="section-header">
+          <h2 id="platform-heading" class="section-label">Official Platform</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <a
+          class="primary-cta"
+          href="https://carbona.me"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Explore CARBONA official website at carbona.me (opens in a new tab)"
+        >
+          <div class="cta-top">
+            <span class="cta-kicker">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18" />
+              </svg>
+              Primary Destination
+            </span>
+            <span class="cta-url-pill">carbona.me</span>
+          </div>
+
+          <div class="cta-bottom-row">
+            <div class="cta-body">
+              <h3 class="cta-title">Explore CARBONA</h3>
+              <p class="cta-desc">
+                Discover how technology makes industrial sustainability measurable.
+              </p>
+            </div>
+
+            <span class="cta-action" aria-hidden="true">
+              Visit Platform
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7" />
+                <path d="M8 7h9v9" />
+              </svg>
+            </span>
+          </div>
+        </a>
+      </section>
+
+      <!-- SOCIAL LINKS SECTION -->
+      <section class="section s-social" aria-labelledby="social-heading">
+        <div class="section-header">
+          <h2 id="social-heading" class="section-label">Official Channels</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="social-grid">
+          <!-- Facebook -->
+          <a
+            class="social-card"
+            href="https://www.facebook.com/profile.php?id=61596117933310"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="CARBONA on Facebook (opens in a new tab)"
+          >
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.1H7.6v3h2.6V21h3.3z" />
+              </svg>
+            </span>
+            <span class="social-info">
+              <span class="social-name">Facebook</span>
+              <span class="social-sub">Official page &amp; updates</span>
+            </span>
+            <span class="social-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M8 7h9v9" />
+              </svg>
+            </span>
+          </a>
+
+          <!-- Instagram -->
+          <a
+            class="social-card"
+            href="https://www.instagram.com/carbona.info?cnvx=cHYzeDRlcHB2bjlr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="CARBONA on Instagram @carbona.info (opens in a new tab)"
+          >
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="social-info">
+              <span class="social-name">Instagram</span>
+              <span class="social-sub">@carbona.info</span>
+            </span>
+            <span class="social-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M8 7h9v9" />
+              </svg>
+            </span>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            class="social-card"
+            href="https://www.linkedin.com/company/carbona-%D9%83%D8%B1%D8%A8%D9%88%D9%86%D8%A9/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="CARBONA on LinkedIn (opens in a new tab)"
+          >
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.08 8.22C14.12 8.22 13.21 9.29 12.71 10.07V8.5H9.35C9.4 9.49 9.35 19.5 9.35 19.5H12.71V13.36C12.71 13.02 12.74 12.69 12.84 12.45C13.11 11.78 13.73 11.09 14.77 11.09C16.12 11.09 16.66 12.12 16.66 13.62V19.5H20.02V13.02H20.44Z" />
+              </svg>
+            </span>
+            <span class="social-info">
+              <span class="social-name">LinkedIn</span>
+              <span class="social-sub">CARBONA · كربونة</span>
+            </span>
+            <span class="social-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M8 7h9v9" />
+              </svg>
+            </span>
+          </a>
+
+          <!-- WhatsApp -->
+          <a
+            class="social-card"
+            href="https://wa.me/message/KYR6TC7RXBDSD1"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Message CARBONA on WhatsApp (opens in a new tab)"
+          >
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.41 1.31-1.95 1.39-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+              </svg>
+            </span>
+            <span class="social-info">
+              <span class="social-name">WhatsApp</span>
+              <span class="social-sub">Direct business messaging</span>
+            </span>
+            <span class="social-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M8 7h9v9" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Coming Soon Platforms (Inert, no fake URLs) -->
+        <p class="upcoming-label">Expanding Soon</p>
+        <div class="upcoming-grid" role="list" aria-label="Upcoming social platforms">
+          <div class="upcoming-card" role="listitem" aria-disabled="true">
+            <span class="upcoming-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </span>
+            <span class="upcoming-name">X</span>
+            <span class="upcoming-pill">Coming Soon</span>
+          </div>
+
+          <div class="upcoming-card" role="listitem" aria-disabled="true">
+            <span class="upcoming-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.8 8.001a2.75 2.75 0 00-1.94-1.947C18.15 5.6 12 5.6 12 5.6s-6.15 0-7.86.454A2.75 2.75 0 002.2 8.001C1.75 9.72 1.75 12 1.75 12s0 2.28.45 3.999a2.75 2.75 0 001.94 1.947c1.71.454 7.86.454 7.86.454s6.15 0 7.86-.454a2.75 2.75 0 001.94-1.947c.45-1.72.45-3.999.45-3.999s0-2.28-.45-3.999zM9.95 14.85V9.15L15.1 12l-5.15 2.85z" />
+              </svg>
+            </span>
+            <span class="upcoming-name">YouTube</span>
+            <span class="upcoming-pill">Coming Soon</span>
+          </div>
+
+          <div class="upcoming-card" role="listitem" aria-disabled="true">
+            <span class="upcoming-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z" />
+              </svg>
+            </span>
+            <span class="upcoming-name">TikTok</span>
+            <span class="upcoming-pill">Coming Soon</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="section s-contact" aria-labelledby="contact-heading">
+        <div class="section-header">
+          <h2 id="contact-heading" class="section-label">Direct Contact</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <a
+              class="contact-link"
+              href="mailto:Carbona.info@gmail.com"
+              aria-label="Send email to Carbona.info@gmail.com"
+            >
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" />
+                </svg>
+              </span>
+              <span class="contact-meta">
+                <span class="contact-kind">Email</span>
+                <span class="contact-value">Carbona.info@gmail.com</span>
+              </span>
+            </a>
+            <button
+              class="copy-btn"
+              type="button"
+              data-copy="Carbona.info@gmail.com"
+              data-label="Email address"
+              aria-label="Copy email address"
+              title="Copy email"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" />
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="contact-card">
+            <a
+              class="contact-link"
+              href="tel:+201155328297"
+              aria-label="Call +20 11 55328297"
+            >
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                </svg>
+              </span>
+              <span class="contact-meta">
+                <span class="contact-kind">Phone</span>
+                <span class="contact-value">+20 11 55328297</span>
+              </span>
+            </a>
+            <button
+              class="copy-btn"
+              type="button"
+              data-copy="+201155328297"
+              data-label="Phone number"
+              aria-label="Copy phone number"
+              title="Copy phone number"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" />
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- WITH THANKS SECTION -->
+      <section class="section s-thanks" aria-labelledby="thanks-heading">
+        <div class="thanks-card">
+          <h2 id="thanks-heading" class="thanks-heading">WITH THANKS</h2>
+
+          <div class="thanks-grid">
+            <a
+              class="thanks-link"
+              href="https://wa.me/201066793517"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Rehab Ebrahim on WhatsApp (opens in a new tab)"
+            >
+              <span class="thanks-person">
+                <span class="thanks-monogram" aria-hidden="true">RE</span>
+                <span>Rehab Ebrahim</span>
+              </span>
+              <span class="thanks-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2z" />
+                </svg>
+                WhatsApp
+              </span>
+            </a>
+
+            <a
+              class="thanks-link"
+              href="https://wa.me/201155328161"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Eslam Hany on WhatsApp (opens in a new tab)"
+            >
+              <span class="thanks-person">
+                <span class="thanks-monogram" aria-hidden="true">EH</span>
+                <span>Eslam Hany</span>
+              </span>
+              <span class="thanks-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2z" />
+                </svg>
+                WhatsApp
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="footer-brand">
+        <strong>CARBONA</strong>
+        <span aria-hidden="true">·</span>
+        <span class="footer-ar" lang="ar" dir="rtl">كربونة</span>
+      </div>
+      <span class="footer-note">Environmental Intelligence · Egypt</span>
+    </footer>
+  </div>
+
+  <!-- Toast feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 6L9 17l-5-5" />
+    </svg>
+    <span id="toastText">Copied</span>
+  </div>
+
+  <script>
+    (function () {
+      // Graceful fallback if the external SVG logo cannot load
+      var logoImg = document.getElementById("carbonaLogo");
+      var logoFallback = document.getElementById("logoFallback");
+      if (logoImg && logoFallback) {
+        logoImg.addEventListener("error", function () {
+          logoImg.style.display = "none";
+          logoFallback.style.display = "inline-flex";
+        });
+      }
+
+      // Copy-to-clipboard with fallback and non-blocking toast
+      var toast = document.getElementById("toast");
+      var toastText = document.getElementById("toastText");
+      var toastTimer = null;
+
+      function showToast(message) {
+        if (!toast || !toastText) return;
+        toastText.textContent = message;
+        toast.classList.add("is-visible");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("is-visible");
+        }, 2200);
+      }
+
+      function fallbackCopy(value) {
+        var textarea = document.createElement("textarea");
+        textarea.value = value;
+        textarea.setAttribute("readonly", "");
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, value.length);
+        var copied = false;
+        try {
+          copied = document.execCommand("copy") === true;
+        } catch (err) {
+          copied = false;
+        }
+        document.body.removeChild(textarea);
+        return copied;
+      }
+
+      function handleCopyResult(ok, label) {
+        if (ok) {
+          showToast(label + " copied");
+        } else {
+          showToast("Could not copy " + label.toLowerCase());
+        }
+      }
+
+      var copyButtons = document.querySelectorAll(".copy-btn");
+      copyButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var value = btn.getAttribute("data-copy");
+          var label = btn.getAttribute("data-label") || "Value";
+          if (!value) return;
+
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(value).then(
+              function () {
+                handleCopyResult(true, label);
+              },
+              function () {
+                handleCopyResult(fallbackCopy(value), label);
+              }
+            );
+          } else {
+            handleCopyResult(fallbackCopy(value), label);
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
